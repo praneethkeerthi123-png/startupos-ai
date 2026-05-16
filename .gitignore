@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+.env
+.env.local
+.env.production
+.DS_Store
+npm-debug.log*
+coverage
+.vite
+server/data/*.json
+*.tsbuildinfo
+client/vite.config.js
+client/vite.config.d.ts

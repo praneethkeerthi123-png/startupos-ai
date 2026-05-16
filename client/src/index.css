@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 20% 99%;
+    --foreground: 240 6% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+    --muted: 240 11% 96%;
+    --muted-foreground: 240 4% 44%;
+    --border: 240 7% 88%;
+    --input: 240 10% 96%;
+    --ring: 211 100% 45%;
+    --primary: 211 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 142 71% 45%;
+    --accent-foreground: 0 0% 100%;
+    --success: 142 71% 45%;
+    --warning: 38 92% 50%;
+    --danger: 358 75% 52%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-foreground antialiased;
+    letter-spacing: 0;
+    background:
+      radial-gradient(circle at top left, rgba(0, 113, 227, 0.08), transparent 28rem),
+      radial-gradient(circle at top right, rgba(120, 120, 128, 0.08), transparent 30rem),
+      linear-gradient(180deg, #ffffff 0%, #fbfbfd 46%, #f5f5f7 100%);
+  }
+
+  ::selection {
+    background: rgba(0, 113, 227, 0.16);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-black/[0.08] bg-white/80 shadow-panel backdrop-blur-2xl;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      0 24px 70px rgba(15, 23, 42, 0.10);
+  }
+
+  .surface-panel {
+    @apply border border-black/[0.08] bg-card/90 shadow-panel;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+
+  .premium-border {
+    position: relative;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      inset 0 -1px 0 rgba(15, 23, 42, 0.05);
+  }
+
+  .apple-headline {
+    letter-spacing: 0;
+    background: linear-gradient(180deg, #111111 0%, #1d1d1f 42%, #6e6e73 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .screen-reflection {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .screen-reflection::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(115deg, rgba(255, 255, 255, 0.7), transparent 22%, transparent 62%, rgba(0, 113, 227, 0.08));
+    opacity: 0.45;
+  }
+}
+
+/* Light theme compatibility for older dark utility classes in existing screens. */
+.text-white,
+.text-white\/85,
+.text-white\/75,
+.text-white\/72,
+.text-white\/68,
+.text-white\/62 {
+  color: #1d1d1f !important;
+}
+
+.text-white\/50,
+.text-white\/45,
+.text-white\/38,
+.text-white\/25 {
+  color: #6e6e73 !important;
+}
+
+[class*="border-white"] {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+[class*="bg-white/"] {
+  background-color: rgba(255, 255, 255, 0.78) !important;
+}
+
+[class*="bg-black/"] {
+  background-color: rgba(245, 245, 247, 0.86) !important;
+}
+
+.bg-danger.text-white,
+[style*="background-color"].text-white {
+  color: #ffffff !important;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7c7cc;
+  border-radius: 999px;
+}
