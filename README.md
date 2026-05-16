@@ -44,6 +44,17 @@ startup-os-ai/
   README.md
 ```
 
+## Documentation Map
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [API reference](docs/API_REFERENCE.md)
+- [Authentication flow](docs/AUTH_FLOW.md)
+- [Database models](docs/DATABASE_MODELS.md)
+- [AI features](docs/AI_FEATURES.md)
+- [Deployment checklist](docs/DEPLOYMENT_CHECKLIST.md)
+- [Recruiter walkthrough](docs/RECRUITER_WALKTHROUGH.md)
+- [Resume notes](docs/RESUME_NOTES.md)
+
 ## Features
 
 - JWT signup, login, protected routes, and persisted sessions
