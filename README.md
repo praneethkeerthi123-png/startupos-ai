@@ -1,4 +1,4 @@
-# StartupOS AI
+## StartupOS AI
 
 StartupOS AI is a full-stack SaaS web app for startup teams. It combines a premium Apple-inspired workspace, task execution workflows, team analytics, and OpenAI-powered tools for meeting summaries, task extraction, professional email drafting, and founder/product/business assistance.
 
